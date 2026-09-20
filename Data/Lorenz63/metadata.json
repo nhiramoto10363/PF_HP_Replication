@@ -1,0 +1,21 @@
+{
+  "model": "Lorenz63",
+  "dim": 3,
+  "steps": 50000,
+  "dt": 0.01,
+  "sigma": 10.0,
+  "rho": 28.0,
+  "beta": 2.6666666666666665,
+  "warmup_steps": 1000,
+  "obs_interval": 1,
+  "obs_noise_std": 1.0,
+  "system_noise_std": 0.3,
+  "obs_dim": 3,
+  "num_observations": 50000,
+  "seed_traj": 42,
+  "seed_obs": 123,
+  "files": {
+    "true_states_parquet": "Data/Lorenz63/true_states.parquet",
+    "observations_parquet": "Data/Lorenz63/observations.parquet"
+  }
+}

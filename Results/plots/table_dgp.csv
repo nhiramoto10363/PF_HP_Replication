@@ -1,0 +1,7 @@
+Model,Configuration,"$(\sigma_{\rm sys},\sigma_{\rm obs})$",$\log Z$,$\Delta\log Z$,RMSE
+RandomWalk,Grid optimum,"(0.15, 0.2)",-219.9,0,0.147
+RandomWalk,DGP,"(0.15, 0.2)",-219.2,+0.7,0.147
+Lorenz-63,Grid optimum,"(0.4, 1)",-9856.1,0,0.494
+Lorenz-63,DGP,"(0.3, 1)",-9951.6,-95.6,0.484
+Lorenz-96,Grid optimum,"(0.5, 2.94)",-106556.6,0,3.680
+Lorenz-96,DGP,"(0.3, 1.5)",-171398.1,-64841.5,4.355

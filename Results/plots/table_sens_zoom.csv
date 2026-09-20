@@ -1,0 +1,4 @@
+Model,logZ_mean,logZ_std,worst_dlogZ,worst_pct,rmse_mean,rmse_std,inc_sys_mean,inc_sys_std,inc_obs_mean,inc_obs_std
+RandomWalk,-224.9,3.1,-9.3,4.22,0.148,0.001,0.159,0.008,0.183,0.005
+Lorenz-63,-9904.8,49.2,-149.1,1.51,0.502,0.007,0.494,0.044,1.130,0.034
+Lorenz-96,-106916.4,101.7,-497.9,0.47,3.533,0.036,0.466,0.020,3.279,0.066

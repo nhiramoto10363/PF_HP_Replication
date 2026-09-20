@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{Noise-scale tuning: full grid search vs.\ PRS, evaluated at the same target particle count $N$. The grid-search row is the seed-averaged grid optimum. $\Delta\log Z$ is the PRS minus grid-best $\log Z$; the cost ratio is the PRS cost divided by the full seed-averaged grid cost.}
+\label{tab:main}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & Method & Selected $\Phi$ & $\log Z$ & $\Delta\log Z$ & RMSE & Cost ratio \\
+\midrule
+RandomWalk & Grid search & (0.15, 0.2) & -219.9 & 0 & 0.147 & 1.00 \\
+RandomWalk & PRS & (0.156, 0.184) & -218.9 & +1.0 & 0.147 & 0.020 \\
+Lorenz-63 & Grid search & (0.4, 1) & -9856.1 & 0 & 0.494 & 1.00 \\
+Lorenz-63 & PRS & (0.461, 1.08) & -9854.9 & +1.2 & 0.499 & 0.020 \\
+Lorenz-96 & Grid search & (0.5, 2.94) & -106556.6 & 0 & 3.680 & 1.00 \\
+Lorenz-96 & PRS & (0.486, 3.18) & -106625.4 & -68.8 & 3.551 & 0.020 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\caption{Refinement-factor sensitivity on the noise-scale task. Statistics are taken over the $3\times3$ grid of shrink/expansion factors $\gamma\in\{0.3,0.5,0.7\}$, $\psi\in\{1.5,2,3\}$ (each cell seed-averaged over 3 seeds). Worst $\Delta\log Z$ is the lowest-scoring cell minus the grid-best $\log Z$ (percentage of $|\log Z|$ in parentheses); $\hat\sigma_{\rm sys}$ and $\hat\sigma_{\rm obs}$ are the selected noise scales.}
+\label{tab:sens_zoom}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Model & $\log Z$ (mean$\pm$std) & Worst $\Delta\log Z$ & RMSE (mean$\pm$std) & $\hat\sigma_{\rm sys}$ & $\hat\sigma_{\rm obs}$ \\
+\midrule
+RandomWalk & $-224.9 \pm 3.1$ & $-9.3$ (4.22\%) & $0.148 \pm 0.001$ & $0.159 \pm 0.008$ & $0.183 \pm 0.005$ \\
+Lorenz-63 & $-9904.8 \pm 49.2$ & $-149.1$ (1.51\%) & $0.502 \pm 0.007$ & $0.494 \pm 0.044$ & $1.130 \pm 0.034$ \\
+Lorenz-96 & $-106916.4 \pm 101.7$ & $-497.9$ (0.47\%) & $3.533 \pm 0.036$ & $0.466 \pm 0.020$ & $3.279 \pm 0.066$ \\
+\bottomrule
+\end{tabular}
+\end{table}

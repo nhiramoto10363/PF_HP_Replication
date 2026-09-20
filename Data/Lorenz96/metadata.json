@@ -1,0 +1,18 @@
+{
+  "model": "Lorenz96",
+  "dim": 40,
+  "steps": 20000,
+  "F": 8.0,
+  "dt": 0.005,
+  "warmup_steps": 2000,
+  "obs_interval": 10,
+  "obs_noise_std": 1.5,
+  "system_noise_std": 0.3,
+  "num_observations": 2000,
+  "seed_traj": 42,
+  "seed_obs": 123,
+  "files": {
+    "true_states_parquet": "Data/Lorenz96/true_states.parquet",
+    "observations_parquet": "Data/Lorenz96/observations.parquet"
+  }
+}
