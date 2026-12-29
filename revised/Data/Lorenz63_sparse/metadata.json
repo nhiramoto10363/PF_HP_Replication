@@ -1,0 +1,15 @@
+{
+  "model": "Lorenz63",
+  "source": "RMPF rmpf-npg/data/lorenz63 (copied 2026-12-09); obs/truth drop index 0, y0 = obs[0] is the initial-ensemble centre",
+  "dim": 3,
+  "dt": 0.01,
+  "obs_interval": 20,
+  "obs_noise_std": 1.0,
+  "system_noise_std": 0.01,
+  "filter_system_noise_std": 0.01,
+  "truth": "noise-free",
+  "num_observations": 2499,
+  "files": {
+    "data_npz": "Data/Lorenz63_sparse/data.npz"
+  }
+}

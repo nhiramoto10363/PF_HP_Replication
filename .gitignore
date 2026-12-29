@@ -2,14 +2,10 @@ __pycache__/
 *.py[cod]
 *.nbc
 *.nbi
-
-# Common-random-number cache: large and regenerated on first run
-Data/*/crn/
-
-# Cluster job output
-logs/
-*.o[0-9]*
-*.e[0-9]*
-
-.DS_Store
+.venv/
 .ipynb_checkpoints/
+.DS_Store
+/revised/output/
+/revised/reference/
+/revised/prs/results/
+/revised/prs/logs/

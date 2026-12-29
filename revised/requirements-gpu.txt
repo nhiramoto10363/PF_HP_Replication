@@ -1,0 +1,3 @@
+-r requirements.txt
+# Tested with the CUDA 12 toolkit.
+cupy-cuda12x==14.3.0

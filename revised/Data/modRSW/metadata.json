@@ -1,0 +1,47 @@
+{
+  "model": "modRSW",
+  "nx": 200,
+  "nx_truth": 400,
+  "hour": 0.144,
+  "spinup_hours": 240,
+  "steps": 720,
+  "obs_interval_hours": 1,
+  "obs_sigma": [
+    0.05,
+    0.02,
+    0.003
+  ],
+  "obs_noise_std": 1.0,
+  "obs_h_idx": [
+    0,
+    25,
+    50,
+    75,
+    100,
+    125,
+    150,
+    175
+  ],
+  "obs_ur_idx": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180
+  ],
+  "seed_obs": 2026,
+  "q_from_hours": [
+    192,
+    239
+  ],
+  "system_noise_std": 0.15,
+  "source": "Kent+ GMD 2022 Table 2; prs/modrsw.py",
+  "files": {
+    "data_npz": "Data/modRSW/data.npz"
+  }
+}

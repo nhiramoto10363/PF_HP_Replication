@@ -1,0 +1,16 @@
+{
+  "model": "RandomWalk1D",
+  "dim": 1,
+  "num_steps": 1500,
+  "num_observations": 1500,
+  "system_noise_std": 0.15,
+  "system_noise_var": 0.0225,
+  "obs_noise_std": 0.2,
+  "obs_noise_var": 0.04000000000000001,
+  "x0": 0.0,
+  "seed_traj": 42,
+  "seed_obs": 123,
+  "files": {
+    "data_npz": "Data/RandomWalk/data.npz"
+  }
+}
